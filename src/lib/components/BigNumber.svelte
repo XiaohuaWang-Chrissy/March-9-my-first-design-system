@@ -11,7 +11,9 @@
   {/if}
 </div>
 
-<style>
+<style lang="scss">
+  @use '../styles' as *;
+
   .big-number {
     text-align: center;
     padding: 1.5rem;
@@ -43,4 +45,25 @@
     margin-top: 0.25rem;
     font-style: italic;
   }
+  
+  @include mobile {
+    .big-number {
+      padding: var(--spacing-sm);
+    }
+
+    .number {
+      font-size: var(--font-size-3xl);
+    }
+
+    .label {
+      margin-top: var(--spacing-xs);
+      font-size: var(--font-size-sm);
+    }
+
+    .footnote {
+      margin-top: var(--spacing-xs);
+      font-size: var(--font-size-xs);
+    }
+  }
+
 </style>
